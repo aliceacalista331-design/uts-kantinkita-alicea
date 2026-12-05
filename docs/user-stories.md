@@ -1,81 +1,111 @@
-
 # User Stories KantinKita
 
-## 1. Pendahuluan
+User story berikut menggambarkan kebutuhan sistem berdasarkan sudut pandang pengguna KantinKita. Setiap user story dilengkapi dengan prioritas dan referensi GitHub Issue terkait.
 
-Dokumen ini berisi kebutuhan sistem KantinKita dalam bentuk User Story. Setiap User Story menjelaskan kebutuhan pengguna berdasarkan peran dan tujuan yang ingin dicapai melalui sistem.
+## US-01 — Login Kasir
 
-## 2. Daftar User Stories
-
-### US-01: Login Kasir
 **Sebagai** kasir,  
-**Saya ingin** masuk ke dalam sistem menggunakan akun yang terdaftar,  
-**Sehingga** saya dapat mengakses fitur transaksi dan mengelola pesanan pelanggan.
+**saya ingin** masuk ke sistem menggunakan akun yang terdaftar,  
+**sehingga** saya dapat mengakses fitur kasir sesuai hak akses saya.
 
-**Issue Terkait:** Kasir dapat masuk ke sistem.
+- **Prioritas:** High
+- **Related Issue:** Kasir dapat masuk ke sistem.
 
-### US-02: Melihat Daftar Menu
+## US-02 — Melihat dan Mencari Menu
+
 **Sebagai** mahasiswa,  
-**Saya ingin** melihat daftar menu beserta harga dan ketersediaannya,  
-**Sehingga** saya dapat memilih makanan atau minuman yang ingin dipesan.
+**saya ingin** melihat daftar menu, mencari menu berdasarkan nama, dan mengetahui harganya,  
+**sehingga** saya dapat menentukan makanan atau minuman yang ingin dipesan.
 
-**Issue Terkait:**
-- Kasir dapat melihat daftar menu.
-- Pengguna dapat melihat harga menu.
+- **Prioritas:** High
+- **Related Issues:**
+  - Kasir dapat melihat daftar menu.
+  - Pengguna dapat mencari menu berdasarkan nama.
+  - Pengguna dapat melihat harga menu.
 
-### US-03: Membuat Preorder
+## US-03 — Membuat Preorder
+
 **Sebagai** mahasiswa,  
-**Saya ingin** memesan makanan terlebih dahulu dan menentukan waktu pengambilan,  
-**Sehingga** saya dapat mengambil pesanan sesuai waktu yang telah dipilih.
+**saya ingin** memilih menu dan menentukan waktu pengambilan pesanan,  
+**sehingga** saya dapat memesan makanan sebelum datang ke kantin.
 
-**Issue Terkait:**
-- Mahasiswa dapat membuat preorder.
-- Mahasiswa dapat memilih waktu pengambilan.
+- **Prioritas:** High
+- **Related Issues:**
+  - Mahasiswa dapat membuat preorder.
+  - Mahasiswa dapat memilih waktu pengambilan.
 
-### US-04: Melihat Status Pesanan
+## US-04 — Melihat Status Pesanan
+
 **Sebagai** mahasiswa,  
-**Saya ingin** melihat status pesanan yang telah dibuat,  
-**Sehingga** saya mengetahui apakah pesanan masih diproses atau sudah siap diambil.
+**saya ingin** melihat perkembangan status pesanan,  
+**sehingga** saya mengetahui apakah pesanan masih menunggu, sedang diproses, atau siap diambil.
 
-**Issue Terkait:** Mahasiswa dapat melihat status pesanan.
+- **Prioritas:** High
+- **Related Issue:** Mahasiswa dapat melihat status pesanan.
 
-### US-05: Mengelola Stok Menu
+## US-05 — Mengelola Stok Menu
+
 **Sebagai** pemilik stan,  
-**Saya ingin** menambahkan menu dan memperbarui jumlah stok,  
-**Sehingga** informasi ketersediaan makanan dan minuman selalu sesuai dengan kondisi stok.
+**saya ingin** menambah menu dan memperbarui jumlah stok,  
+**sehingga** ketersediaan menu dapat dikelola dengan baik.
 
-**Issue Terkait:**
-- Pemilik stan dapat menambah menu.
-- Pemilik stan dapat memperbarui stok.
-- Menu habis tidak dapat dipesan.
+- **Prioritas:** High
+- **Related Issues:**
+  - Pemilik stan dapat menambah menu.
+  - Pemilik stan dapat memperbarui stok.
+  - Menu habis tidak dapat dipesan.
 
-### US-06: Mencatat Transaksi
+## US-06 — Mencatat Transaksi
+
 **Sebagai** kasir,  
-**Saya ingin** mencatat transaksi dan metode pembayaran pelanggan,  
-**Sehingga** setiap pembelian dapat tercatat dengan benar.
+**saya ingin** mencatat transaksi, metode pembayaran, dan menghasilkan bukti transaksi,  
+**sehingga** proses pembayaran dapat tercatat dengan baik.
 
-**Issue Terkait:**
-- Kasir dapat mencatat transaksi.
-- Sistem menghitung total transaksi.
-- Kasir dapat mencatat metode pembayaran.
-- Sistem menghasilkan bukti transaksi.
+- **Prioritas:** High
+- **Related Issues:**
+  - Kasir dapat mencatat transaksi.
+  - Sistem menghitung total transaksi.
+  - Kasir dapat mencatat metode pembayaran.
+  - Sistem menghasilkan bukti transaksi.
 
-### US-07: Melihat Laporan Penjualan
+## US-07 — Melihat Laporan Penjualan
+
 **Sebagai** pengelola kantin,  
-**Saya ingin** melihat laporan penjualan harian dan menyaringnya berdasarkan tanggal,  
-**Sehingga** saya dapat memantau perkembangan penjualan kantin.
+**saya ingin** melihat dan menyaring laporan penjualan berdasarkan tanggal,  
+**sehingga** saya dapat memantau hasil penjualan kantin.
 
-**Issue Terkait:**
-- Pengelola dapat melihat laporan penjualan harian.
-- Pengelola dapat menyaring laporan berdasarkan tanggal.
+- **Prioritas:** Medium
+- **Related Issues:**
+  - Pengelola dapat melihat laporan penjualan harian.
+  - Pengelola dapat menyaring laporan berdasarkan tanggal.
 
-### US-08: Melihat Riwayat Pesanan
-**Sebagai** mahasiswa,  
-**Saya ingin** melihat riwayat transaksi atau pesanan sebelumnya,  
-**Sehingga** saya dapat mengetahui catatan pemesanan yang pernah dilakukan.
+## US-08 — Melihat Riwayat Pesanan
 
-**Issue Terkait:** Pengguna dapat melihat riwayat transaksi atau pesanan.
+**Sebagai** pengguna,  
+**saya ingin** melihat riwayat transaksi atau pesanan,  
+**sehingga** saya dapat mengetahui catatan aktivitas pemesanan sebelumnya.
 
-## 3. Kesimpulan
+- **Prioritas:** Medium
+- **Related Issue:** Pengguna dapat melihat riwayat transaksi atau pesanan.
 
-User Story KantinKita menggambarkan kebutuhan empat kelompok pengguna, yaitu kasir, mahasiswa, pemilik stan, dan pengelola kantin. Setiap User Story dihubungkan dengan Issue yang menjadi dasar pencatatan kebutuhan pengembangan sistem.
+## US-09 — Membatalkan Pesanan
+
+**Sebagai** kasir,  
+**saya ingin** membatalkan pesanan yang memenuhi aturan pembatalan,  
+**sehingga** pesanan yang tidak dapat dilanjutkan bisa ditangani sesuai ketentuan.
+
+- **Prioritas:** Medium
+- **Related Issue:** Kasir dapat membatalkan pesanan yang memenuhi aturan pembatalan.
+
+## US-10 — Menangani Gangguan Koneksi
+
+**Sebagai** pengguna,  
+**saya ingin** mendapatkan pesan yang jelas ketika koneksi terputus,  
+**sehingga** saya mengetahui bahwa sistem sedang mengalami gangguan koneksi.
+
+- **Prioritas:** Medium
+- **Related Issue:** Sistem memberikan pesan yang jelas jika koneksi terputus.
+
+---
+
+**Catatan:** Prioritas ditentukan berdasarkan kepentingan fitur terhadap proses utama KantinKita. Prioritas ini merupakan perencanaan pengembangan, bukan hasil pengujian sistem.
