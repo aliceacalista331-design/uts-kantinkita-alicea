@@ -37,3 +37,15 @@ Berikut fitur yang tidak termasuk dalam pengembangan KantinKita untuk rilis pert
 ## 4. Batasan Proyek
 
 Pengembangan KantinKita pada rilis pertama difokuskan pada kebutuhan operasional kantin, yaitu transaksi, preorder, status pesanan, pengelolaan stok, dan laporan penjualan.
+
+## Alasan Fitur di Luar Lingkup
+
+### 1. Layanan Pengantaran Makanan
+
+Fitur layanan pengantaran makanan tidak dimasukkan ke dalam ruang lingkup pengembangan KantinKita karena sistem difokuskan pada proses pemesanan, pencatatan transaksi, pengelolaan stok, dan pengambilan pesanan secara langsung di kantin. Penambahan layanan pengantaran membutuhkan pengelolaan kurir, informasi lokasi, serta proses distribusi yang akan meningkatkan kompleksitas pengembangan.
+
+### 2. Integrasi Payment Gateway Otomatis
+
+Integrasi payment gateway otomatis belum menjadi prioritas dalam pengembangan awal KantinKita. Fitur ini membutuhkan integrasi dengan layanan pihak ketiga, pengaturan keamanan transaksi, serta proses pengujian pembayaran. Untuk tahap awal, sistem cukup mendukung pencatatan metode pembayaran oleh kasir.
+
+Dengan pembatasan tersebut, pengembangan KantinKita dapat lebih berfokus pada kebutuhan utama operasional kantin.
